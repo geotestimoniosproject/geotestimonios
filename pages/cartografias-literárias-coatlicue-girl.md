@@ -9,7 +9,7 @@ nav: false
 
 **Description:**
 
-[Coaticue Girl Map:](https://geotestimoniosproject-eng.github.io/coatlicue-girl/){:target="_blank" rel="noopener"}
+[Coatlicue Girl Map:](https://geotestimoniosproject-eng.github.io/coatlicue-girl/){:target="_blank" rel="noopener"}
 <iframe
 	src="https://geotestimoniosproject-eng.github.io/coatlicue-girl/"
 	width="100%"
