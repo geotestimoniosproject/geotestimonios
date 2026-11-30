@@ -5,7 +5,7 @@ permalink: /cartografias-literárias/coaticue-girl/
 nav: false
 ---
 
-# Coaticue Girl
+# Coatlicue Girl
 
 **Description:**
 
