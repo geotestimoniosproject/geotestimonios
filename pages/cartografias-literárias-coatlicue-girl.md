@@ -24,7 +24,14 @@ nav: false
 **StoryMap:**
 
 **Database:**
-[Coatlicue Girl Database (Google Sheets)](https://docs.google.com/spreadsheets/d/1mBcKyS-TgxEa2lGqYusGK0G_gIRjGXyWDcYg-tNcs28/edit?gid=164271551#gid=164271551){:target="_blank" rel="noopener"}
+<iframe
+	src="https://docs.google.com/spreadsheets/d/1mBcKyS-TgxEa2lGqYusGK0G_gIRjGXyWDcYg-tNcs28/edit?gid=164271551#gid=164271551/pubhtml?widget=true&headers=false"
+	width="100%"
+	height="700"
+	style="border:1px solid #ddd; border-radius:8px;"
+	loading="lazy"
+	frameborder="0"
+></iframe>
 
 **Reflection:**
 
